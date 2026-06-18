@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Post | Findly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="module" src="assets/js/pages/add-post.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+      <button class="nav-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="site-nav" data-site-nav>
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="posts.html">Browse</a>
+        <a data-nav href="add-post.html">Add Post</a>
+        <a data-nav href="user-panel.html">User Panel</a>
+        <a data-nav href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-title">
+        <span class="eyebrow">Create report</span>
+        <h1>Add report</h1>
+        <p>Submit details for review.</p>
+      </section>
+
+      <form class="post-form" data-add-post-form>
+        <section class="form-grid">
+          <div class="form-main">
+            <div class="field">
+              <label for="title">Post title</label>
+              <input id="title" name="title" type="text" required maxlength="90" placeholder="Example: Lost black mobile in library">
+            </div>
+
+            <div class="choice-group" aria-label="Report type">
+              <label class="choice-card">
+                <input type="radio" name="type" value="lost" required checked>
+                <span>Lost item</span>
+                <small>Searching</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="type" value="found" required>
+                <span>Found item</span>
+                <small>Return item</small>
+              </label>
+            </div>
+
+            <div class="two-col">
+              <div class="field">
+                <label for="category">Category</label>
+                <select id="category" name="category" data-custom-select required>
+                  <option value="watch">Watch</option>
+                  <option value="mobile">Mobile</option>
+                  <option value="laptop">Laptop</option>
+                  <option value="charger">Charger</option>
+                  <option value="bag">Bag</option>
+                  <option value="wallet">Wallet</option>
+                  <option value="keys">Keys</option>
+                  <option value="documents">Documents</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="location">Location</label>
+                <select id="location" name="location" data-custom-select required>
+                  <option value="main-gate">Main Gate</option>
+                  <option value="library">Library</option>
+                  <option value="cafeteria">Cafeteria</option>
+                  <option value="lab-block">Lab Block</option>
+                  <option value="auditorium">Auditorium</option>
+                  <option value="parking">Parking Area</option>
+                  <option value="hostel">Hostel</option>
+                  <option value="transport">Transport</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="two-col">
+              <div class="field">
+                <label for="date">Date</label>
+                <input id="date" name="date" type="text" required placeholder="YYYY-MM-DD" data-datepicker>
+              </div>
+              <div class="field">
+                <label for="priority">Priority</label>
+                <select id="priority" name="priority" data-custom-select required>
+                  <option value="low">Low</option>
+                  <option value="medium" selected>Medium</option>
+                  <option value="high">High</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="choice-group three" aria-label="Condition">
+              <label class="choice-card compact">
+                <input type="radio" name="condition" value="new" required>
+                <span>New</span>
+              </label>
+              <label class="choice-card compact">
+                <input type="radio" name="condition" value="good" required checked>
+                <span>Good</span>
+              </label>
+              <label class="choice-card compact">
+                <input type="radio" name="condition" value="used" required>
+                <span>Used</span>
+              </label>
+            </div>
+
+            <div class="field">
+              <label for="description">Description</label>
+              <textarea id="description" name="description" rows="4" required placeholder="Color, brand, marks, and place"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="tags">Tags</label>
+              <input id="tags" name="tags" type="text" placeholder="black, apple, library, charger">
+            </div>
+          </div>
+
+          <aside class="form-side">
+            <div class="image-uploader">
+              <img data-image-preview alt="Selected item preview">
+              <div class="field">
+                <label for="imageUrl">Image URL</label>
+                <input id="imageUrl" name="imageUrl" type="url" data-image-url placeholder="Paste image URL">
+              </div>
+              <label class="upload-button" for="imageUpload">Upload image</label>
+              <input id="imageUpload" type="file" accept="image/*" data-image-upload>
+            </div>
+
+            <div class="field">
+              <label for="ownerName">Your name</label>
+              <input id="ownerName" name="ownerName" type="text" required placeholder="Reporter name">
+            </div>
+            <div class="field">
+              <label for="contact">Contact</label>
+              <input id="contact" name="contact" type="text" required placeholder="Phone or email">
+            </div>
+            <div class="field">
+              <label for="contactPreference">Contact preference</label>
+              <select id="contactPreference" name="contactPreference" data-custom-select required>
+                <option value="phone">Phone</option>
+                <option value="email">Email</option>
+                <option value="message">Message first</option>
+              </select>
+            </div>
+
+            <button class="btn primary full" type="submit">Submit for review</button>
+          </aside>
+        </section>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+          <p>Lost and found for daily essentials.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>Explore</h2>
+            <a href="posts.html">Browse reports</a>
+            <a href="add-post.html">Add post</a>
+            <a href="user-panel.html">User panel</a>
+            <a href="admin.html">Admin panel</a>
+          </div>
+          <div>
+            <h2>Categories</h2>
+            <a href="posts.html?type=lost">Lost items</a>
+            <a href="posts.html?type=found">Found items</a>
+            <a href="posts.html?q=laptop">Electronics</a>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <a href="mailto:support@findly.local">support@findly.local</a>
+            <a href="tel:+8801712345678">+880 1712 345678</a>
+            <span>Open daily, 9 AM - 6 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Findly Lost and Found</span>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Fb</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">In</a>
+          <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">X</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

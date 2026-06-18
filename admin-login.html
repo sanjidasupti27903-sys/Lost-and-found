@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Findly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="module" src="assets/js/pages/admin-login.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+      <button class="nav-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="site-nav" data-site-nav>
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="posts.html">Browse</a>
+        <a data-nav href="add-post.html">Add Post</a>
+        <a data-nav href="user-panel.html">User Panel</a>
+        <a data-nav href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="auth-page">
+      <section class="auth-card">
+        <div class="auth-copy">
+          <span class="eyebrow">Secure area</span>
+          <h1>Admin login</h1>
+          <p>Review reports, moderate posts, and monitor system activity.</p>
+          <div class="credential-note">
+            <strong>Demo access</strong>
+            <span>admin@findly.local / admin123</span>
+          </div>
+        </div>
+        <form class="auth-form" data-admin-login>
+          <div class="field">
+            <label for="adminEmail">Email</label>
+            <input id="adminEmail" name="email" type="email" required placeholder="admin@findly.local">
+          </div>
+          <div class="field">
+            <label for="adminPassword">Password</label>
+            <input id="adminPassword" name="password" type="password" required placeholder="admin123">
+          </div>
+          <button class="btn primary full" type="submit">Sign in</button>
+          <button class="btn secondary full" type="button" data-fill-admin>Use demo login</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

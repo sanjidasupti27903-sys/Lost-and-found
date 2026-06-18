@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Findly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="module" src="assets/js/pages/admin.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+      <button class="nav-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="site-nav" data-site-nav>
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="posts.html">Browse</a>
+        <a data-nav href="add-post.html">Add Post</a>
+        <a data-nav href="user-panel.html">User Panel</a>
+        <a data-nav href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page admin-page">
+      <section class="admin-hero">
+        <div>
+          <span class="eyebrow">Admin panel</span>
+          <h1>Admin dashboard</h1>
+          <p>Review posts and activity.</p>
+        </div>
+        <div class="admin-session">
+          <span>Signed in</span>
+          <strong data-admin-email>admin@findly.local</strong>
+          <button class="btn secondary" type="button" data-admin-logout>Logout</button>
+        </div>
+      </section>
+
+      <section class="metric-grid admin-stats">
+        <div><strong data-admin-total>0</strong><span>total posts</span></div>
+        <div><strong data-admin-pending>0</strong><span>pending</span></div>
+        <div><strong data-admin-comments>0</strong><span>comments</span></div>
+        <div><strong data-admin-hidden>0</strong><span>hidden</span></div>
+      </section>
+
+      <section class="admin-layout">
+        <div class="admin-table-panel">
+          <div class="section-head compact">
+            <span>
+              <small>Moderation</small>
+              <h2>Post queue</h2>
+            </span>
+            <button class="btn secondary" type="button" data-reset-demo>Reset data</button>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Post</th>
+                  <th>Status</th>
+                  <th>Type</th>
+                  <th>Priority</th>
+                  <th>Comments</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody data-admin-posts></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="admin-side">
+          <div class="solid-panel admin-control-panel">
+            <div class="section-head compact">
+              <span>
+                <small>Controls</small>
+                <h2>Queue filter</h2>
+              </span>
+            </div>
+            <div class="field">
+              <label for="adminStatus">Status</label>
+              <select id="adminStatus" data-admin-status data-custom-select>
+                <option value="all">All posts</option>
+                <option value="pending">Pending</option>
+                <option value="approved">Approved</option>
+                <option value="resolved">Resolved</option>
+                <option value="hidden">Hidden</option>
+              </select>
+            </div>
+            <div class="admin-note">
+              <strong>Workflow</strong>
+              <span>Approve clear reports, hide unsafe posts, and mark returned items resolved.</span>
+            </div>
+          </div>
+
+          <div class="activity-log">
+            <div class="section-head compact">
+              <span>
+                <small>System</small>
+                <h2>Activity log</h2>
+              </span>
+            </div>
+            <ul data-admin-log></ul>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+          <p>Lost and found for daily essentials.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>Explore</h2>
+            <a href="posts.html">Browse reports</a>
+            <a href="add-post.html">Add post</a>
+            <a href="user-panel.html">User panel</a>
+            <a href="admin.html">Admin panel</a>
+          </div>
+          <div>
+            <h2>Categories</h2>
+            <a href="posts.html?type=lost">Lost items</a>
+            <a href="posts.html?type=found">Found items</a>
+            <a href="posts.html?q=laptop">Electronics</a>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <a href="mailto:support@findly.local">support@findly.local</a>
+            <a href="tel:+8801712345678">+880 1712 345678</a>
+            <span>Open daily, 9 AM - 6 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Findly Lost and Found</span>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Fb</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">In</a>
+          <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">X</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

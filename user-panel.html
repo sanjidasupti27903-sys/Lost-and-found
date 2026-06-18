@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Panel | Findly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="module" src="assets/js/pages/user-panel.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+      <button class="nav-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="site-nav" data-site-nav>
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="posts.html">Browse</a>
+        <a data-nav href="add-post.html">Add Post</a>
+        <a data-nav href="user-panel.html">User Panel</a>
+        <a data-nav href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page panel-page">
+      <section class="panel-hero">
+        <div>
+          <span class="eyebrow">User panel</span>
+          <h1>My reports</h1>
+          <p><strong data-user-name></strong> · <span data-user-email></span></p>
+        </div>
+        <div class="panel-actions">
+          <a class="btn primary" href="add-post.html">Add report</a>
+          <button class="btn secondary" type="button" data-user-logout>Logout</button>
+        </div>
+      </section>
+
+      <section class="metric-grid">
+        <div><strong data-user-total>0</strong><span>Total</span></div>
+        <div><strong data-user-pending>0</strong><span>Pending</span></div>
+        <div><strong data-user-resolved>0</strong><span>Resolved</span></div>
+        <div><strong data-user-comments>0</strong><span>Comments</span></div>
+      </section>
+
+      <section class="solid-panel">
+        <div class="section-head compact">
+          <span>
+            <small>Tracking</small>
+            <h2>Submitted reports</h2>
+          </span>
+        </div>
+        <div class="user-report-list" data-user-posts></div>
+      </section>
+    </main>
+  </body>
+</html>

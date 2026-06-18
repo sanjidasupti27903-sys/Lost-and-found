@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login | Findly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="module" src="assets/js/pages/user-login.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+      <button class="nav-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="site-nav" data-site-nav>
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="posts.html">Browse</a>
+        <a data-nav href="add-post.html">Add Post</a>
+        <a data-nav href="user-panel.html">User Panel</a>
+        <a data-nav href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="auth-page">
+      <section class="auth-card">
+        <div class="auth-copy">
+          <span class="eyebrow">User area</span>
+          <h1>User login</h1>
+          <p>Track reports submitted with your name or email.</p>
+          <div class="credential-note">
+            <strong>Demo access</strong>
+            <span>arif.findly@example.com / user123</span>
+          </div>
+        </div>
+        <form class="auth-form" data-user-login>
+          <div class="field">
+            <label for="userName">Name</label>
+            <input id="userName" name="name" type="text" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="userEmail">Email</label>
+            <input id="userEmail" name="email" type="email" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="userPassword">Password</label>
+            <input id="userPassword" name="password" type="password" required placeholder="Minimum 4 characters">
+          </div>
+          <button class="btn primary full" type="submit">Sign in</button>
+          <button class="btn secondary full" type="button" data-fill-user>Use demo login</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

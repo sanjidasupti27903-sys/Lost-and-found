@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Reports | Findly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="module" src="assets/js/pages/posts.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+      <button class="nav-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="site-nav" data-site-nav>
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="posts.html">Browse</a>
+        <a data-nav href="add-post.html">Add Post</a>
+        <a data-nav href="user-panel.html">User Panel</a>
+        <a data-nav href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-title">
+        <span class="eyebrow">Search reports</span>
+        <h1>Browse reports</h1>
+        <p>Search by item, place, or date.</p>
+      </section>
+
+      <form class="filter-panel" data-filter-form>
+        <div class="field wide">
+          <label for="q">Search</label>
+          <input id="q" name="q" type="search" placeholder="Item, color, place">
+        </div>
+        <div class="field">
+          <label for="type">Type</label>
+          <select id="type" name="type" data-custom-select>
+            <option value="all">All</option>
+            <option value="lost">Lost</option>
+            <option value="found">Found</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category" data-custom-select>
+            <option value="all">All items</option>
+            <option value="watch">Watch</option>
+            <option value="mobile">Mobile</option>
+            <option value="laptop">Laptop</option>
+            <option value="charger">Charger</option>
+            <option value="bag">Bag</option>
+            <option value="wallet">Wallet</option>
+            <option value="keys">Keys</option>
+            <option value="documents">Documents</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="location">Location</label>
+          <select id="location" name="location" data-custom-select>
+            <option value="all">All places</option>
+            <option value="main-gate">Main Gate</option>
+            <option value="library">Library</option>
+            <option value="cafeteria">Cafeteria</option>
+            <option value="lab-block">Lab Block</option>
+            <option value="auditorium">Auditorium</option>
+            <option value="parking">Parking Area</option>
+            <option value="hostel">Hostel</option>
+            <option value="transport">Transport</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input id="date" name="date" type="text" placeholder="YYYY-MM-DD" data-datepicker>
+        </div>
+        <div class="field">
+          <label for="sort">Sort</label>
+          <select id="sort" name="sort" data-custom-select>
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="popular">Most viewed</option>
+          </select>
+        </div>
+        <button class="btn secondary" type="reset">Clear</button>
+      </form>
+
+      <div class="results-head">
+        <strong data-result-count>0 reports found</strong>
+        <div class="result-actions">
+          <div class="dropdown" data-dropdown>
+            <button class="btn secondary" type="button" data-dropdown-button>Share list</button>
+            <div class="dropdown-menu">
+              <button type="button" data-copy-link>Copy page link</button>
+              <a href="mailto:?subject=Findly lost and found reports&body=Browse the latest reports here.">Email list</a>
+              <a href="https://wa.me/?text=Findly%20lost%20and%20found%20reports" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+          <a class="btn primary" href="add-post.html">Add report</a>
+        </div>
+      </div>
+
+      <div class="card-grid browse-grid" data-post-grid></div>
+      <div class="empty-state" data-empty-state hidden>
+        <h2>No matching reports</h2>
+        <p>Try a wider search or add a new lost and found post.</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/findly-logo.svg" alt=""><strong>Findly</strong></a>
+          <p>Lost and found for daily essentials.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>Explore</h2>
+            <a href="posts.html">Browse reports</a>
+            <a href="add-post.html">Add post</a>
+            <a href="user-panel.html">User panel</a>
+            <a href="admin.html">Admin panel</a>
+          </div>
+          <div>
+            <h2>Categories</h2>
+            <a href="posts.html?type=lost">Lost items</a>
+            <a href="posts.html?type=found">Found items</a>
+            <a href="posts.html?q=laptop">Electronics</a>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <a href="mailto:support@findly.local">support@findly.local</a>
+            <a href="tel:+8801712345678">+880 1712 345678</a>
+            <span>Open daily, 9 AM - 6 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Findly Lost and Found</span>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Fb</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">In</a>
+          <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">X</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
